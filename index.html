@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Trader Niloy VIP</title>
+</head>
+
+<body style="background:black;color:white;text-align:center;">
+
+<h1>TRADER NILOY VIP ANALYSIS</h1>
+
+<button onclick="go()">ANALYZE</button>
+
+<h2 id="result">WAIT...</h2>
+
+<script>
+function go(){
+  let r = Math.random();
+  if(r > 0.5){
+    document.getElementById("result").innerHTML = "BIG";
+  } else {
+    document.getElementById("result").innerHTML = "SMALL";
+  }
+}
+</script>
+
+</body>
+</html>
